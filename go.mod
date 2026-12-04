@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/a-h/templ v0.3.1118
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/google/go-github/v91 v91.0.0
 	github.com/google/uuid v1.6.0
